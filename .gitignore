@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*.local
+next-env.d.ts
+*.tsbuildinfo
+
+# The shared starter kit lives here for reference only, it is not part of
+# this site (672 MB, its own node_modules).
+_TEMPLATE/
